@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mongo Database practice</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="container">
+        <form action="http://localhost:27017/post" method="POST">
+            <label for="regd_num">Registration Number: </label>
+            <input type="text" id="regd_num" name="regd_num" placeholder="registration number">
+            <label for="name">Name: </label>
+            <input type="text" id="name" name="name" placeholder="name">
+            <label for="email">Email: </label>
+            <input type="email" id="email" name="email" placeholder="email">
+            <label for="branch">Branch: </label>
+            <select name="branch" id="branch">
+                <option value="Education">Education</option>
+                <option value="Agriculture">Agriculture</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Criminology">Criminology</option>
+                <option value="Management">Management</option>
+            </select>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
